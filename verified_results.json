@@ -1,0 +1,190 @@
+{
+  "variants": 100,
+  "genes": {
+    "BRCA1": 20,
+    "CFTR": 20,
+    "LDLR": 20,
+    "MYH7": 20,
+    "PAH": 20
+  },
+  "germline": 1878,
+  "eligible": 1151,
+  "groups": 378,
+  "singleton": 206,
+  "primary": {
+    "groups": 172,
+    "variants": 74,
+    "reports": 945,
+    "outcomes": {
+      "Exact agreement": 101,
+      "Compatible": 51,
+      "With uncertainty": 18,
+      "Opposing": 2
+    },
+    "all_vus": 6,
+    "any_vus": 25,
+    "opposing_vus": 1
+  },
+  "blank": {
+    "groups": 131,
+    "variants": 73,
+    "reports": 808,
+    "outcomes": {
+      "Exact agreement": 75,
+      "Compatible": 38,
+      "With uncertainty": 16,
+      "Opposing": 2
+    },
+    "all_vus": 6,
+    "any_vus": 23,
+    "opposing_vus": 1
+  },
+  "specific": {
+    "groups": 41,
+    "variants": 28,
+    "reports": 137,
+    "outcomes": {
+      "Exact agreement": 26,
+      "Compatible": 13,
+      "With uncertainty": 2
+    },
+    "all_vus": 0,
+    "any_vus": 2,
+    "opposing_vus": 0
+  },
+  "reviewed": {
+    "groups": 152,
+    "variants": 71,
+    "reports": 748,
+    "outcomes": {
+      "Exact agreement": 99,
+      "Compatible": 40,
+      "With uncertainty": 12,
+      "Opposing": 1
+    },
+    "all_vus": 4,
+    "any_vus": 16,
+    "opposing_vus": 0
+  },
+  "inheritance": {
+    "": 1606,
+    "Unknown mechanism": 7,
+    "Autosomal dominant inheritance": 174,
+    "Autosomal recessive inheritance": 71,
+    "Autosomal unknown": 1,
+    "Semidominant inheritance": 19
+  },
+  "paths": {
+    "ClassifiedRecord/ClinicalAssertionList/ClinicalAssertion/AttributeSet/Attribute": 272,
+    "ClassifiedRecord/Classifications/GermlineClassification/ConditionList/TraitSet/Trait/AttributeSet/Attribute": 33
+  },
+  "stats": {
+    "method_only": 693,
+    "multi_trait": 40,
+    "PubMed ID": 1373,
+    "Classification comment": 889,
+    "Assertion method": 1540,
+    "Evaluation date": 1619,
+    "outside_germline": 8
+  },
+  "frequency": 68,
+  "pubmed": {
+    "Classification": 544,
+    "ObservedIn": 42,
+    "Assertion method": 1054,
+    "ClinicalAssertion": 82,
+    "ObservedData": 59,
+    "Method": 8
+  },
+  "functional_markers": 8,
+  "functional_variants": 7,
+  "repeated": 2,
+  "multiple_groups": 44,
+  "spans": {
+    "All": {
+      "total": 172,
+      "usable": 164,
+      "median_days": 2796.5,
+      "range_days": [
+        24,
+        14068
+      ],
+      "missing": 97
+    },
+    "Exact agreement": {
+      "total": 101,
+      "usable": 96,
+      "median_days": 2530.5,
+      "range_days": [
+        24,
+        14068
+      ],
+      "missing": 54
+    },
+    "Compatible": {
+      "total": 51,
+      "usable": 48,
+      "median_days": 4037.5,
+      "range_days": [
+        24,
+        13775
+      ],
+      "missing": 38
+    },
+    "With uncertainty": {
+      "total": 18,
+      "usable": 18,
+      "median_days": 2780.5,
+      "range_days": [
+        234,
+        12910
+      ],
+      "missing": 3
+    },
+    "Opposing": {
+      "total": 2,
+      "usable": 2,
+      "median_days": 9661.0,
+      "range_days": [
+        9223,
+        10099
+      ],
+      "missing": 2
+    }
+  },
+  "pairs": [
+    {
+      "stage": "1 Raw strings",
+      "pairs": 38145,
+      "different": 5276
+    },
+    {
+      "stage": "2 Normalized tiers",
+      "pairs": 38145,
+      "different": 3999
+    },
+    {
+      "stage": "3 Same specific disease",
+      "pairs": 7007,
+      "different": 755
+    },
+    {
+      "stage": "4 Same inheritance field",
+      "pairs": 4894,
+      "different": 399
+    },
+    {
+      "stage": "5 Distinct organizations",
+      "pairs": 4893,
+      "different": 398
+    },
+    {
+      "stage": "6 Unique organizations in group",
+      "pairs": 4893,
+      "different": 398
+    }
+  ],
+  "excluded_pct": 76.2,
+  "vus_exact_pct": 5.9,
+  "vus_total_pct": 3.5
+}

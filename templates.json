@@ -1,0 +1,110 @@
+{
+  "intro": [
+    "ClinVar lists {gene} variant {id} as “{label}” at the variant level.",
+    "ClinVar-এ {gene} জিনের {id} নম্বর ভ্যারিয়েন্টের সামগ্রিক শ্রেণি “{label}”।"
+  ],
+  "Opposing": [
+    "For the selected condition, one group of submissions links the variant to disease and another argues against that link. The comparison cannot determine which is correct.",
+    "নির্বাচিত রোগের ক্ষেত্রে কিছু জমাদাতা ভ্যারিয়েন্টটির সঙ্গে রোগের সম্পর্ক আছে বলে মনে করেন, অন্যদের মত এর বিপরীত। এই তুলনা থেকে কোনটি সঠিক তা বলা যায় না।"
+  ],
+  "With uncertainty": [
+    "At least one submission reports uncertainty while another assigns a different tier. Uncertainty alone does not imply danger.",
+    "অন্তত একটি প্রতিবেদনে রোগের সঙ্গে সম্পর্ক অনিশ্চিত বলা হয়েছে। অন্য প্রতিবেদনে ভিন্ন শ্রেণি দেওয়া হয়েছে। অনিশ্চয়তা মানেই বিপদ নয়।"
+  ],
+  "Compatible": [
+    "The labels differ in certainty but point in the same direction for this condition.",
+    "এই রোগের ক্ষেত্রে মতের দিক একই, তবে নিশ্চয়তার মাত্রায় পার্থক্য আছে।"
+  ],
+  "Exact agreement": [
+    "All compared submissions use the same tier. Agreement can include shared uncertainty.",
+    "তুলনা করা সব প্রতিবেদনে একই শ্রেণি দেওয়া হয়েছে। সবাই সম্পর্কটিকে অনিশ্চিত বললেও এমন মিল দেখা যায়।"
+  ],
+  "Insufficient": [
+    "Only one submission qualifies in this context. Agreement cannot be assessed.",
+    "এই প্রেক্ষাপটে একটি মাত্র প্রতিবেদন তুলনার শর্ত পূরণ করেছে। মতের মিল আছে কি না বলা যায় না।"
+  ],
+  "Excluded": [
+    "No submissions meet all matching rules.",
+    "কোনো প্রতিবেদনই তুলনার সব শর্ত পূরণ করেনি।"
+  ],
+  "frequency": [
+    [
+      "No structured population frequency appears here. Other sources may contain one.",
+      "এই রেকর্ডের নির্দিষ্ট ঘরে জনসংখ্যায় ভ্যারিয়েন্টটির হার নেই। অন্য উৎসে তথ্য থাকতে পারে।"
+    ],
+    [
+      "A population frequency is listed. It cannot establish personal risk.",
+      "জনসংখ্যায় ভ্যারিয়েন্টটির হার দেওয়া আছে। তা থেকে ব্যক্তিগত ঝুঁকি নির্ধারণ করা যায় না।"
+    ]
+  ],
+  "terms": {
+    "Genetic variant": [
+      "A DNA sequence difference relative to a reference.",
+      "রেফারেন্স ডিএনএ ক্রমের তুলনায় কোনো পার্থক্য।"
+    ],
+    "Mutation": [
+      "A change in DNA. The word alone says nothing about harm.",
+      "ডিএনএতে পরিবর্তন। শব্দটি নিজে থেকে ক্ষতি বোঝায় না।"
+    ],
+    "Gene": [
+      "A DNA region that supplies instructions for a functional product such as RNA.",
+      "ডিএনএর যে অংশে আরএনএ বা অন্য কার্যকরী উপাদান তৈরির নির্দেশ থাকে।"
+    ],
+    "Pathogenic": [
+      "Evidence supports a disease-causing role for the stated condition.",
+      "নির্দিষ্ট রোগটি ঘটাতে এই পরিবর্তনের ভূমিকা আছে বলে প্রমাণ সমর্থন করে।"
+    ],
+    "Likely pathogenic": [
+      "Evidence strongly favors a disease-causing role, with some uncertainty.",
+      "রোগ সৃষ্টিতে ভূমিকা থাকার পক্ষে জোরালো প্রমাণ আছে, তবে কিছু অনিশ্চয়তা রয়ে গেছে।"
+    ],
+    "Benign": [
+      "Evidence supports that the variant does not cause this condition.",
+      "প্রমাণ অনুযায়ী ভ্যারিয়েন্টটি এই রোগের কারণ নয়।"
+    ],
+    "Likely benign": [
+      "Evidence leans strongly against a causal role.",
+      "এটি রোগের কারণ নয় বলেই জোরালো ইঙ্গিত পাওয়া যায়।"
+    ],
+    "Uncertain significance": [
+      "A variant of uncertain significance (VUS) has no clear determination for this condition.",
+      "ভ্যারিয়েন্টটি এই রোগের কারণ কি না, বর্তমান প্রমাণে তা স্পষ্ট নয়।"
+    ],
+    "Conflicting classifications": [
+      "Reported interpretations differ across categories. Check the condition and review rules.",
+      "বিভিন্ন প্রতিবেদনের সিদ্ধান্তে অমিল আছে। রোগের নাম ও পর্যালোচনার নিয়ম মিলিয়ে দেখুন।"
+    ],
+    "Population frequency": [
+      "How often an allele occurs in a sampled population.",
+      "নমুনাভুক্ত জনগোষ্ঠীতে একটি অ্যালিল কত ঘন ঘন দেখা যায়।"
+    ],
+    "Functional evidence": [
+      "Studies examining changes to biological function.",
+      "জৈবিক কাজে কোনো পরিবর্তন হয় কি না তা নিয়ে গবেষণা থেকে পাওয়া প্রমাণ।"
+    ],
+    "Clinical significance": [
+      "The reported relevance of a variant to a health condition.",
+      "কোনো স্বাস্থ্যগত অবস্থার সঙ্গে ভ্যারিয়েন্টটির সম্পর্ক নিয়ে প্রতিবেদনের বক্তব্য।"
+    ],
+    "Review status": [
+      "ClinVar information about review, criteria and consensus as applicable.",
+      "মূল্যায়নের নিয়ম, বিশেষজ্ঞ পর্যালোচনা বা মতের মিল নিয়ে ClinVar-এর তথ্য।"
+    ],
+    "Supporting evidence": [
+      "Observations used to justify an interpretation.",
+      "যেসব পর্যবেক্ষণের ভিত্তিতে একটি ব্যাখ্যা দেওয়া হয়।"
+    ],
+    "Evidence limitations": [
+      "What the records cannot establish, including information outside the captured fields.",
+      "যেসব বিষয়ে এই রেকর্ড থেকে সিদ্ধান্ত নেওয়া যায় না। প্রাসঙ্গিক তথ্য অন্যত্রও থাকতে পারে।"
+    ]
+  },
+  "all_vus": [
+    "Every organization reported uncertain significance (VUS). Agreement does not establish a biological effect.",
+    "সব প্রতিষ্ঠানই বলেছে, রোগের সঙ্গে সম্পর্ক অনিশ্চিত। সবার মত মিললেও ভ্যারিয়েন্টটির প্রভাব জানা যায়নি।"
+  ],
+  "unspecified": [
+    "Inheritance was unspecified in this group.",
+    "এই দলের প্রতিবেদনগুলোতে বংশগতির ধরন উল্লেখ করা হয়নি।"
+  ]
+}
