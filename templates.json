@@ -8,20 +8,20 @@
     "নির্বাচিত রোগের ক্ষেত্রে কিছু জমাদাতা ভ্যারিয়েন্টটির সঙ্গে রোগের সম্পর্ক আছে বলে মনে করেন, অন্যদের মত এর বিপরীত। এই তুলনা থেকে কোনটি সঠিক তা বলা যায় না।"
   ],
   "With uncertainty": [
-    "At least one submission reports uncertainty while another assigns a different tier. Uncertainty alone does not imply danger.",
-    "অন্তত একটি প্রতিবেদনে রোগের সঙ্গে সম্পর্ক অনিশ্চিত বলা হয়েছে। অন্য প্রতিবেদনে ভিন্ন শ্রেণি দেওয়া হয়েছে। অনিশ্চয়তা মানেই বিপদ নয়।"
+    "Some reports express uncertainty while others give another label. This alone cannot tell us the effect.",
+    "কিছু রিপোর্টে মত অনিশ্চিত, অন্য রিপোর্টে ভিন্ন শ্রেণি। শুধু এ থেকে প্রভাব জানা যায় না।"
   ],
   "Compatible": [
-    "The labels differ in certainty but point in the same direction for this condition.",
-    "এই রোগের ক্ষেত্রে মতের দিক একই, তবে নিশ্চয়তার মাত্রায় পার্থক্য আছে।"
+    "The reports point in the same direction but express different levels of confidence.",
+    "মত একই দিকে, তবে নিশ্চয়তার মাত্রা ভিন্ন।"
   ],
   "Exact agreement": [
-    "All compared submissions use the same tier. Agreement can include shared uncertainty.",
-    "তুলনা করা সব প্রতিবেদনে একই শ্রেণি দেওয়া হয়েছে। সবাই সম্পর্কটিকে অনিশ্চিত বললেও এমন মিল দেখা যায়।"
+    "All eligible reports used the same label. The label can still mean uncertainty.",
+    "সব যোগ্য রিপোর্টে একই শ্রেণি লেখা। সেই শ্রেণি অনিশ্চিতও হতে পারে।"
   ],
   "Insufficient": [
-    "Only one submission qualifies in this context. Agreement cannot be assessed.",
-    "এই প্রেক্ষাপটে একটি মাত্র প্রতিবেদন তুলনার শর্ত পূরণ করেছে। মতের মিল আছে কি না বলা যায় না।"
+    "Only one report qualified here. We need another organization to assess agreement.",
+    "এখানে একটি রিপোর্ট যোগ্য হয়েছে। মত মেলে কি না জানতে আরেকটি প্রতিষ্ঠানের রিপোর্ট প্রয়োজন।"
   ],
   "Excluded": [
     "No submissions meet all matching rules.",
@@ -39,8 +39,8 @@
   ],
   "terms": {
     "Genetic variant": [
-      "A DNA sequence difference relative to a reference.",
-      "রেফারেন্স ডিএনএ ক্রমের তুলনায় কোনো পার্থক্য।"
+      "A difference in the DNA sequence compared with a reference.",
+      "সহজভাবে বললে, একটি রেফারেন্সের সঙ্গে ডিএনএর ক্রমে যে পার্থক্য দেখা যায়, সেটাই জেনেটিক ভ্যারিয়েন্ট।"
     ],
     "Mutation": [
       "A change in DNA. The word alone says nothing about harm.",
@@ -161,6 +161,62 @@
     "Variant of uncertain significance (VUS)": [
       "A variant of uncertain significance (VUS) has no clear determination for this condition.",
       "ভ্যারিয়েন্টটি এই রোগের কারণ কি না, বর্তমান প্রমাণে তা স্পষ্ট নয়।"
+    ],
+    "DNA": [
+      "The molecule that carries genetic instructions.",
+      "ডিএনএতে জীবের বংশগতির নির্দেশনা থাকে।"
+    ],
+    "VUS": [
+      "Variant of uncertain significance. Evidence is insufficient or conflicting for the condition.",
+      "এই জিনগত পরিবর্তনটি রোগের সঙ্গে সম্পর্কিত কি না, তা নিশ্চিত করে বলার মতো পর্যাপ্ত প্রমাণ এখনো নেই।"
+    ],
+    "Classification": [
+      "The label an organization gives a variant for a particular condition.",
+      "কোনো রোগের সঙ্গে ভ্যারিয়েন্টের সম্পর্ক বোঝাতে দেওয়া শ্রেণি।"
+    ],
+    "Autosomal dominant": [
+      "One altered copy of a gene on a non-sex chromosome can be enough for the condition.",
+      "অটোসোমে থাকা জিনের এক কপিতে পরিবর্তনই রোগ প্রকাশের জন্য যথেষ্ট হতে পারে।"
+    ],
+    "Autosomal recessive": [
+      "Usually both copies of a gene on a non-sex chromosome must be affected for the condition to appear.",
+      "রোগ প্রকাশের জন্য সাধারণত অটোসোমে থাকা জিনের দুই কপিতেই পরিবর্তন লাগে।"
+    ],
+    "Submission": [
+      "One report sent to ClinVar. It has its own SCV identifier.",
+      "ClinVar-এ জমা দেওয়া একটি রিপোর্ট। এর নিজস্ব SCV নম্বর থাকে।"
+    ],
+    "Submitter": [
+      "The person or organization providing the report.",
+      "যিনি বা যে প্রতিষ্ঠান রিপোর্ট জমা দিয়েছে।"
+    ],
+    "Variation ID": [
+      "ClinVar’s number for a variant record, such as 439071.",
+      "ভ্যারিয়েন্ট চেনার জন্য ClinVar-এর দেওয়া নম্বর। যেমন 439071।"
+    ],
+    "Evidence gap": [
+      "Information unavailable in the field checked. Evidence may still exist elsewhere.",
+      "যে ঘর দেখা হয়েছে সেখানে তথ্য নেই। অন্য উৎসে প্রমাণ থাকতে পারে।"
+    ],
+    "PubMed": [
+      "A public index of biomedical literature. A paper ID can refer to a guideline.",
+      "জীববিজ্ঞান ও চিকিৎসার প্রকাশনার তালিকা। নম্বরটি কোনো নির্দেশিকারও হতে পারে।"
+    ],
+    "Expert panel": [
+      "A specialist group that reviews a variant using defined criteria.",
+      "নির্দিষ্ট নিয়মে ভ্যারিয়েন্ট পর্যালোচনা করা বিশেষজ্ঞ দল।"
+    ],
+    "Sensitivity analysis": [
+      "Change a rule and check how the results change.",
+      "একটি নিয়ম বদলে দেখা হয় ফলে কতটা পরিবর্তন আসে।"
+    ],
+    "Compatible differences": [
+      "Different confidence levels within the same family, such as benign and likely benign.",
+      "একই দিকে মত, তবে নিশ্চয়তার মাত্রা ভিন্ন। যেমন Benign ও Likely benign।"
+    ],
+    "Opposing interpretations": [
+      "At least one report in each of the benign and pathogenic families for the same context.",
+      "একই প্রেক্ষাপটে রোগের সঙ্গে সম্পর্কের পক্ষে ও বিপক্ষে অন্তত একটি করে রিপোর্ট।"
     ]
   },
   "all_vus": [
