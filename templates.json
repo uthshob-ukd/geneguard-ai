@@ -97,6 +97,70 @@
     "Evidence limitations": [
       "What the records cannot establish, including information outside the captured fields.",
       "যেসব বিষয়ে এই রেকর্ড থেকে সিদ্ধান্ত নেওয়া যায় না। প্রাসঙ্গিক তথ্য অন্যত্রও থাকতে পারে।"
+    ],
+    "Germline": [
+      "In this dataset, the classification concerns a variant that can be passed to offspring. It may also arise for the first time.",
+      "এই শ্রেণিতে এমন পরিবর্তন থাকে যা পরবর্তী প্রজন্মে যেতে পারে। এটি প্রথমবারও দেখা দিতে পারে।"
+    ],
+    "ClinVar": [
+      "A public archive of submitted genetic variant interpretations and related information.",
+      "জিনগত পরিবর্তন নিয়ে বিভিন্ন প্রতিষ্ঠানের জমা দেওয়া ব্যাখ্যা ও তথ্যের উন্মুক্ত সংগ্রহ।"
+    ],
+    "VCV": [
+      "ClinVar’s record for a variant across conditions, such as VCV000439071.",
+      "বিভিন্ন রোগের প্রেক্ষাপটে একই ভ্যারিয়েন্টের সম্মিলিত রেকর্ড।"
+    ],
+    "RCV": [
+      "ClinVar record for a variant and a condition or set of conditions.",
+      "একটি ভ্যারিয়েন্ট ও নির্দিষ্ট রোগ বা রোগসমষ্টির রেকর্ড।"
+    ],
+    "SCV": [
+      "An individual submission. A suffix such as .4 identifies the version.",
+      "একটি জমা দেওয়া প্রতিবেদন। শেষে .4 থাকলে তা চতুর্থ সংস্করণ।"
+    ],
+    "HGVS": [
+      "A standard way to write a sequence change relative to a reference, such as c.29G>A.",
+      "রেফারেন্স ক্রমের তুলনায় পরিবর্তন লেখার স্বীকৃত পদ্ধতি।"
+    ],
+    "MedGen": [
+      "A catalog of medical concepts. A shared identifier helps match names for the same condition.",
+      "রোগের নাম ভিন্ন হলেও একই ধারণার পরিচিতি নম্বর দিয়ে মেলানো যায়।"
+    ],
+    "Assertion method": [
+      "A submitter’s stated framework for deciding a classification. This alone does not show the evidence used.",
+      "শ্রেণি নির্ধারণে ব্যবহৃত নিয়মের বিবরণ। শুধু এটি দেখে প্রমাণের মান বোঝা যায় না।"
+    ],
+    "Aggregate classification": [
+      "ClinVar’s summary across submissions. Differences in review status can affect it.",
+      "জমা দেওয়া প্রতিবেদন থেকে ClinVar-এর সারাংশ। পর্যালোচনার স্তর এতে প্রভাব ফেলতে পারে।"
+    ],
+    "Inheritance": [
+      "How a condition may pass between generations. A blank field leaves this unknown.",
+      "প্রজন্ম থেকে প্রজন্মে রোগ সঞ্চারের ধরন। ঘর খালি থাকলে তা জানা যায় না।"
+    ],
+    "Comparison group": [
+      "Reports sharing a variant, mapped disease and inheritance entry. Two organizations are needed for comparison.",
+      "একই ভ্যারিয়েন্ট, রোগ ও বংশগতির ঘর মিলে তৈরি দল। তুলনার জন্য অন্তত দুইটি প্রতিষ্ঠান লাগে।"
+    ],
+    "Singleton group": [
+      "Just one eligible submission remains in this context.",
+      "এই প্রেক্ষাপটে মাত্র একটি যোগ্য প্রতিবেদন আছে। তুলনা সম্ভব নয়।"
+    ],
+    "Computational sensitivity analysis": [
+      "Repeat the calculation after changing a rule to see how much the result depends on it.",
+      "একটি নিয়ম বদলে আবার হিসাব করে দেখা হয় ফল কতটা বদলায়।"
+    ],
+    "Evidence availability": [
+      "Whether a specified record field is populated. Blank fields cannot rule out other evidence.",
+      "রেকর্ডের নির্দিষ্ট ঘরে তথ্য আছে কি না। খালি ঘর মানেই অন্য প্রমাণ নেই এমন নয়।"
+    ],
+    "Evaluation date": [
+      "When the submitter assessed the classification. Submission and update dates can differ.",
+      "যেদিন শ্রেণিটি মূল্যায়ন করা হয়েছিল। জমা বা হালনাগাদের দিন আলাদা হতে পারে।"
+    ],
+    "Variant of uncertain significance (VUS)": [
+      "A variant of uncertain significance (VUS) has no clear determination for this condition.",
+      "ভ্যারিয়েন্টটি এই রোগের কারণ কি না, বর্তমান প্রমাণে তা স্পষ্ট নয়।"
     ]
   },
   "all_vus": [
@@ -106,5 +170,49 @@
   "unspecified": [
     "Inheritance was unspecified in this group.",
     "এই দলের প্রতিবেদনগুলোতে বংশগতির ধরন উল্লেখ করা হয়নি।"
+  ],
+  "priority": [
+    "Opposing families take priority even when a VUS is present.",
+    "অনিশ্চিত মত থাকলেও বিপরীত দুই ধরনের মতকে আগে গণনা করা হয়।"
+  ],
+  "no_context": [
+    "No eligible group matches the selection. Agreement cannot be assessed.",
+    "নির্বাচিত শর্তে কোনো যোগ্য দল নেই। মতের মিল যাচাই করা যায় না।"
+  ],
+  "caution": [
+    "For education only. No diagnosis or personal risk assessment. Missing fields do not prove evidence is absent.",
+    "শুধু শেখার জন্য। রোগ নির্ণয় বা ব্যক্তিগত ঝুঁকি নির্ধারণের জন্য নয়। ঘর খালি থাকলেও অন্যত্র প্রমাণ থাকতে পারে।"
+  ],
+  "timeline": [
+    "These evaluation dates represent different submitting organizations. They do not establish that a single laboratory changed its interpretation over time.",
+    "এগুলো বিভিন্ন প্রতিষ্ঠানের মূল্যায়নের তারিখ। একই পরীক্ষাগার সময়ের সঙ্গে মত বদলেছে কি না তা বোঝা যায় না।"
+  ],
+  "demo1": [
+    "If five organizations agree, does that mean the biological significance is certain?",
+    "পাঁচটি প্রতিষ্ঠান একমত হলেই কি জৈবিক প্রভাব নিশ্চিত হয়?"
+  ],
+  "demo2": [
+    "Why might different organizations report different classifications for the same genetic variant?",
+    "একই জিনগত পরিবর্তন নিয়ে বিভিন্ন প্রতিষ্ঠানের মত কেন ভিন্ন হতে পারে?"
+  ],
+  "demo3": [
+    "What happens when the aggregate classification and individual reports tell different parts of the story?",
+    "সামগ্রিক শ্রেণি ও আলাদা প্রতিবেদন একসঙ্গে দেখলে কী জানা যায়?"
+  ],
+  "lab": [
+    "Requiring specific inheritance excluded {x} of {n} groups. Of these, {o} had opposing interpretations. Exclusion leaves any disagreement unresolved.",
+    "নির্দিষ্ট বংশগতির তথ্য চাওয়ায় {n}টি দলের মধ্যে {x}টি বাদ পড়েছে। এর মধ্যে {o}টি দলে বিপরীত মত ছিল। বাদ দিলেই মতভেদ মিটে যায় না।"
+  ],
+  "original": [
+    "The original rule matches identical entries, including two blank fields. Different inheritance modes may be hidden.",
+    "মূল নিয়মে একই তথ্য মেলে, এমনকি দুটো খালি ঘরও মেলে। এতে বংশগতির ভিন্নতা আড়াল হতে পারে।"
+  ],
+  "vus": [
+    "In {u} of {e} exact agreements, everyone reported uncertainty. {a} groups included at least one VUS.",
+    "একই শ্রেণি দেওয়া {e}টি দলের মধ্যে {u}টিতে সবাই অনিশ্চিত মত দিয়েছে। অন্তত একটি অনিশ্চিত মত আছে {a}টি দলে।"
+  ],
+  "intro_lab": [
+    "A bilingual computational platform for exploring genetic variant classifications, disagreements and evidence gaps.",
+    "জিনগত পরিবর্তনের শ্রেণি, মতভেদ ও প্রমাণের ঘাটতি অনুসন্ধানের দ্বিভাষিক প্ল্যাটফর্ম।"
   ]
 }

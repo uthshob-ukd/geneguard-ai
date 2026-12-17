@@ -1,0 +1,41 @@
+@font-face{font-family:Bangla;src:url(data:font/ttf;base64,FONTDATA);unicode-range:U+0980-09FF;font-display:swap}
+body,.stApp,p,button,input,[role=option],h1,h2,h3{font-family:Bangla,"Segoe UI",Arial,sans-serif!important}
+.stMainBlockContainer{max-width:1120px;padding:4.25rem 2.6rem 2rem}
+[data-testid=stSidebar] {background:#F5F8FC;border-right:1px solid #dfe8ee}
+[data-testid=stSidebar] [data-testid=stRadio] label{padding:6px 0}
+h1,h2,h3{color:#10243e;letter-spacing:-.027em!important;text-wrap:pretty}
+h1{font-size:clamp(1.55rem,3vw,2.15rem)!important}
+h2{font-size:1.4rem!important} h3{font-size:1.16rem!important}
+.stApp p,.stApp h1,.stApp h2,.stApp h3,.wrap{overflow-wrap:anywhere;line-height:1.5}
+.stButton button,.stDownloadButton button{min-height:44px;border-radius:10px}
+.stButton button[kind=primary]{background:#076d78;border-color:#076d78}
+.stButton button[kind=primary]:hover{background:#10243e}
+.stTextInput input{min-height:46px}
+.brand{font:bold 24px "Segoe UI",sans-serif;letter-spacing:-1px;color:#10243e}.brand span{color:#087F8C}
+.eyebrow{font:700 .75rem "Segoe UI",sans-serif;letter-spacing:.085em;text-transform:uppercase;color:#086976}
+.hero{border-radius:18px;background:#10243e;color:#fff;padding:24px 28px;position:relative;overflow:hidden}
+.hero h1{color:white!important;line-height:1.13!important;padding:6px 0 10px!important;max-width:82%}
+.hero .brand{color:#fff;font-size:21px}.hero .brand span{color:#78ded6}
+.hero .ex{color:#e1eff6;max-width:79%;line-height:1.5}
+.hero svg{position:absolute;right:2%;top:5%;height:90%;width:17%}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}
+.stat{padding:12px 14px;border-radius:12px;background:#f1f7fa;border-top:3px solid #0891B2;font-size:.9rem;color:#304d64}
+.stat b{display:block;font-size:1.65rem;line-height:1.2;color:#10243e;font-variant-numeric:tabular-nums}
+.bn,.note{line-height:1.65;overflow-wrap:anywhere;background:#eaf7f5;padding:12px 16px;border-left:4px solid #087F8C;border-radius:4px 10px 10px 4px}
+.bn{font-family:Bangla,"Nirmala UI",sans-serif;font-size:1.06rem}
+.barlabel{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 8px;font-size:.95rem}
+.track{height:12px;background:#e8eff4;border-radius:4px;overflow:hidden;margin:5px 0 14px}
+.track div{height:100%}
+.badge{font-weight:650;font-size:.88rem}
+details summary,p{overflow-wrap:anywhere}
+@media(max-width:680px){
+.stMainBlockContainer{padding:3.8rem .9rem 1.8rem}
+.hero{padding:16px}.hero svg{height:54px;width:54px;top:0;right:10px}
+.hero .ex,.hero h1{max-width:100%}.hero .ex{font-size:.93rem}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.stat{font-size:.82rem;padding:9px}.stat b{font-size:1.35rem}
+[data-testid=stHorizontalBlock]:has(> [data-testid=stColumn]){flex-wrap:wrap!important}
+[data-testid=stHorizontalBlock]>[data-testid=stColumn]{min-width:100%!important;flex:1 1 100%!important}
+.stButton button p,.stDownloadButton button p{white-space:normal!important;text-overflow:clip!important}
+.hero h1{font-size:clamp(1.32rem,5.9vw,1.6rem)!important} .hero svg{top:3px;height:42px}
+.stApp .barlabel span{overflow-wrap:anywhere;max-width:100%}
+}
